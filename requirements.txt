@@ -1,0 +1,13 @@
+
+reflex==0.8.15a1
+google-genai
+huggingface_hub
+supabase
+fastapi
+uvicorn
+python-dotenv
+transformers
+langdetect
+google-generativeai
+httpx
+requests
